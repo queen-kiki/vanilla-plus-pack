@@ -549,6 +549,11 @@ hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
+file = "mods/bluemap.pw.toml"
+hash = "f33a4720ef4f315b6d1f778039e9f7bdb8f5ef1b58a57d565c30fd1d8adee207"
+metafile = true
+
+[[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
@@ -960,7 +965,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "db24e5e603d8297f89bd833200b0eba2b38c09f9980374076d4766fec6e7eb3b"
+hash = "555c01baea2f2f408f8fdaddaab8961c9ee67136af5d27fde4339c9db7b578f6"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
