@@ -960,7 +960,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "0919b09c9f78e0d67374faa20a2be0761d45027e5d830002ff2de76e6bcb0903"
+hash = "db24e5e603d8297f89bd833200b0eba2b38c09f9980374076d4766fec6e7eb3b"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"

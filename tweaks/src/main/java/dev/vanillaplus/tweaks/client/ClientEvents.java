@@ -12,6 +12,7 @@ import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.CustomizeGuiOverlayEvent;
 import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 import net.neoforged.neoforge.client.event.ScreenEvent;
@@ -21,6 +22,11 @@ public final class ClientEvents {
     private static final int CLOUD_Y = 320; // matches the Complementary cloud height the pack ships
 
     private ClientEvents() {
+    }
+
+    @SubscribeEvent
+    public static void onSetup(FMLClientSetupEvent event) {
+        event.enqueueWork(() -> ServerEntry.addOnce(Minecraft.getInstance()));
     }
 
     @SubscribeEvent
