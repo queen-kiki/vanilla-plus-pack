@@ -754,11 +754,6 @@ hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
-file = "mods/immersive-overlays.pw.toml"
-hash = "ed35222205696d7c7f6e6b43d863becc25ee2fffe3662af616979e5db8d7d2dd"
-metafile = true
-
-[[files]]
 file = "mods/interiors.pw.toml"
 hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
@@ -965,7 +960,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "99ffb1f0bd79e4309a9c8527ae3957b45c0a1aaa57ef91389c810033a3a09d61"
+hash = "0919b09c9f78e0d67374faa20a2be0761d45027e5d830002ff2de76e6bcb0903"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
