@@ -26,7 +26,7 @@ RU = "regions_unexplored"
 # Source textures, and the blockstate each one drives when it isn't the texture's own name.
 TEXTURES = {
     "wisteria_leaves": None,
-    "alpha_oak_leaves": None,
+    "alpha_leaves": None,
     "flowering_leaves_flower": None,
     "apple_oak_leaves_stage_0": "age=0",
     "apple_oak_leaves_stage_1": "age=2",
@@ -45,7 +45,6 @@ OVERRIDES = {
     # Flowering leaves are oak leaves with a flower layer on top.
     "overlayVariants": {f"{RU}:flowering_leaves": "minecraft:block/oak_leaves"},
     "blockIds": {
-        f"{RU}:alpha_oak_leaves": f"{RU}:alpha_leaves",
         f"{RU}:flowering_leaves_flower": f"{RU}:flowering_leaves",
     },
     "dynamicTreesNamespaces": {},
@@ -60,9 +59,8 @@ OVERRIDES = {
     },
     "compileOnly": [],
 }
-# Generated textures that must not ship: Better Leaves already has an identical
-# alpha_oak_leaves, and the flower overlay has to stay at Regions Unexplored's 16px.
-DROP_TEXTURES = ["alpha_oak_leaves", "flowering_leaves_flower"]
+# The flower overlay has to stay at Regions Unexplored's 16px, so the generated one must not ship.
+DROP_TEXTURES = ["flowering_leaves_flower"]
 
 # The generator splits paths on "/", so normalise them on Windows.
 RUNNER = """

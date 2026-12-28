@@ -29,7 +29,7 @@ neoForge {
 
 dependencies {
     // Compile against these, but don't bundle them: they're separate mods in the pack.
-    compileOnly 'maven.modrinth:sable:U678xqle'           // Sable 2.0.5 (airship physics)
+    compileOnly 'maven.modrinth:sable:vmXpTRHT'           // Sable 2.0.7 (airship physics)
     compileOnly 'maven.modrinth:serene-seasons:pHEgQQUE'  // Serene Seasons
 }
 

@@ -1,13 +1,13 @@
 name = "Polytone"
-filename = "polytone-1.21-4.5.3-neoforge.jar"
+filename = "polytone-1.21-5.3.11-neoforge.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/ROLbT0WQ/polytone-1.21-4.5.3-neoforge.jar"
+url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/1qsggE4e/polytone-1.21-5.3.11-neoforge.jar"
 hash-format = "sha512"
-hash = "726b5476c6fb3744af4418afdefaa655a555e70d3e03aafc7f81d2bea878d1c2dea0d61ac0854b0cd4627a872a93020dd1c643bf4e16f02e656bd8fdbf6b5215"
+hash = "21542d7bffe05454921d8b9793a38fb36dbf23bca8d95e4fb5720cae38834c5ecc403d2c47f6bf29b974c2d73a4a63b80f53b5e33cad64cd2127001fe028e3fe"
 
 [update]
 [update.modrinth]
 mod-id = "3qAYkBMB"
-version = "ROLbT0WQ"
+version = "1qsggE4e"

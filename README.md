@@ -20,7 +20,7 @@ The instance comes set up with NeoForge, 6 GB of memory, a low-lag garbage colle
 <summary>Setting it up by hand, or updating an older install</summary>
 
 1. Download [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar) and [packwiz-installer.jar](https://github.com/packwiz/packwiz-installer/releases/download/v0.5.14/packwiz-installer.jar).
-2. In Prism, add an instance for Minecraft 1.21.1, then go to Edit → Version → Install Loader and pick NeoForge 21.1.252.
+2. In Prism, add an instance for Minecraft 1.21.1, then go to Edit → Version → Install Loader and pick NeoForge 21.1.269.
 3. Open the instance folder and put both jars into the `minecraft` folder (create it if it's not there).
 4. Edit → Settings → Custom commands: tick Custom Commands and use this as the pre-launch command:
 

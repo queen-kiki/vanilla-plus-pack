@@ -1,18 +1,18 @@
 name = "Separate Sable Render Distance (Create Aeronautics Addon)"
-filename = "SSRD-1.8.7-1.21.1.jar"
+filename = "SSRD-2.1.2-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fJ183v3D/versions/iZflRKdV/SSRD-1.8.7-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/fJ183v3D/versions/4xMI2jhY/SSRD-2.1.2-1.21.1.jar"
 hash-format = "sha512"
-hash = "fb09bb6799f2f9d8b051bc87920a49ee68319c358d0d23be5beaea444542be8336a52f71b57f81e8871df274fe2e1310121b90a3aded615421e84bcd6dfbae47"
+hash = "e42897bedfd43d7c3545aeda1b69da3ebdc11aa33d28415400506c38016b170acaac546f063297a64c3ccf1fe0cd22bc22c9f06fe9fb0de163a6a188611ca252"
 
 [update]
 [update.modrinth]
 mod-id = "fJ183v3D"
-version = "iZflRKdV"
+version = "4xMI2jhY"
 
 [option]
 optional = true
-default = true
 description = "Shows airships at Distant Horizons range. Only useful with Distant Horizons."
+default = true
