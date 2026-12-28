@@ -26,6 +26,7 @@ public class VanillaPlusTweaks {
 
     public VanillaPlusTweaks(IEventBus modBus, ModContainer container) {
         container.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        container.registerConfig(ModConfig.Type.SERVER, NerfConfig.SPEC);
         LOOT_MODIFIERS.register(modBus);
         LOGGER.info("Vanilla Plus {} loaded", PackInfo.version());
     }

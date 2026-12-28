@@ -316,11 +316,6 @@ hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 preserve = true
 
 [[files]]
-file = "config/smooth_f5.json"
-hash = "a9a3f3af9bc860f05d21fa9faceb7a13349371f0a4d03da6db55d565d9a8adf4"
-preserve = true
-
-[[files]]
 file = "config/smooth_steps.json"
 hash = "97fc2da0e430b871d4f86cae8e0e8e274eeb99d38cd679496480cc1410d0ac55"
 
@@ -524,6 +519,21 @@ hash = "c173e6dd236b2a0d6ba8de0c19c5a63e0075797066f6be1d39c8ae79c03b439e"
 metafile = true
 
 [[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "a19271cda854818e8d949b755be509927f4d73fbd2621283ec3f2014be7f63f0"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "8f5f05a72596ecc0dd11be483785c8a521e987dc2fe6d2fef212c2a382a0c779"
+metafile = true
+
+[[files]]
+file = "mods/apothic-enchanting.pw.toml"
+hash = "0d3ca07f510b7674932be8e109f394ab23aa4cd1aee04020ea0d509a0d1dd619"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
@@ -564,11 +574,6 @@ hash = "b6b702e432d0a9089ab5ccbf0c83951f6afe1315822c668659b8b04e4f3b99f7"
 metafile = true
 
 [[files]]
-file = "mods/countereds-smooth-f5.pw.toml"
-hash = "9015eef0aa725b973bc9dac06031e2f249e52527849d868770673f55cdeb3695"
-metafile = true
-
-[[files]]
 file = "mods/countereds-smooth-steps.pw.toml"
 hash = "f9ea845750427836c9ce65e23f1820946e4f657540088d008264ffb6d5224659"
 metafile = true
@@ -581,6 +586,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-central-kitchen.pw.toml"
+hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
@@ -604,6 +614,16 @@ hash = "449b16842873efbc52b71786d6c7cab8b354b98058da0fbde4180a7726912119"
 metafile = true
 
 [[files]]
+file = "mods/create-estrogen.pw.toml"
+hash = "2e6b4b91ba3df20af4e4ff370a1ee2cd97211b066cd09c2c9f801ec96d592b63"
+metafile = true
+
+[[files]]
+file = "mods/create-goggles.pw.toml"
+hash = "5de2bbab0826b5241e16746b0b739ca5169b0a9df38181d58e8519e6ea7f535f"
+metafile = true
+
+[[files]]
 file = "mods/create-jetpack.pw.toml"
 hash = "157b009cd9b2a7f55f2b7d0abdc2f9f7d49eade208a786c71cc6d2f8430bba4a"
 metafile = true
@@ -611,6 +631,11 @@ metafile = true
 [[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
+metafile = true
+
+[[files]]
+file = "mods/create-storage-neo-forge.pw.toml"
+hash = "fc495b0db7e92b52e64bdaa12c8f1d023ef2324227d6fa9d1bb76a980c51dedf"
 metafile = true
 
 [[files]]
@@ -694,6 +719,11 @@ hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
 
 [[files]]
+file = "mods/field-guide.pw.toml"
+hash = "9a2a230bf9f3bc1aa6f11ce247359375fa1c43610e196a19c90a73218b77f678"
+metafile = true
+
+[[files]]
 file = "mods/friends-and-foes-forge.pw.toml"
 hash = "29837ccda1b9c0b156dcebb9a659047ffaa935b9d5fb23c29bd49e4942410d9f"
 metafile = true
@@ -724,6 +754,11 @@ hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
+file = "mods/immersive-overlays.pw.toml"
+hash = "ed35222205696d7c7f6e6b43d863becc25ee2fffe3662af616979e5db8d7d2dd"
+metafile = true
+
+[[files]]
 file = "mods/interiors.pw.toml"
 hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
@@ -731,6 +766,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "b9fee5f23ec96789c80ee9064ec6bf60689ca740af530cc26d88a2c7c6488d2d"
+metafile = true
+
+[[files]]
+file = "mods/item-descriptions.pw.toml"
+hash = "e5347f876614ddeaff10c2e7417f946ac5ef56c56acf7838d166d1cd5a8d9d1c"
 metafile = true
 
 [[files]]
@@ -816,6 +856,16 @@ metafile = true
 [[files]]
 file = "mods/particular-reforged.pw.toml"
 hash = "023c0ffb7502db74c0cc9b157d479e5cd5e130d481c0eff895553339440d2c12"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
@@ -915,7 +965,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "e3f0a594466ad6787ee7d4cf5a39f3c820c571d2b2abc12e29b7851b218fd37d"
+hash = "99ffb1f0bd79e4309a9c8527ae3957b45c0a1aaa57ef91389c810033a3a09d61"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
