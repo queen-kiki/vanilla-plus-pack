@@ -1,0 +1,13 @@
+name = "QuickStack & Craft"
+filename = "quickstackcraft-neoforge-1.21.1-1.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dpXerb2j/versions/KtcLj4Ym/quickstackcraft-neoforge-1.21.1-1.2.4.jar"
+hash-format = "sha512"
+hash = "e220d601a251f466cd51814b9d398ed3ec4ffec002acd0b1ca6f190aa4b02b6ba1b64ebd45664be0d4ac58babb1fe6a9ba23ff7340121083b017d39a2ecffaa5"
+
+[update]
+[update.modrinth]
+mod-id = "dpXerb2j"
+version = "KtcLj4Ym"

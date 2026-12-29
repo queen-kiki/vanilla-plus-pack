@@ -894,6 +894,11 @@ hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
+file = "mods/quickstack-craft.pw.toml"
+hash = "193406249d7b110f8d5b9f75c4581e25e27e2f9ff79b53c784ea15ac2ee73bfb"
+metafile = true
+
+[[files]]
 file = "mods/regions-unexplored.pw.toml"
 hash = "3dcbee513d6df6f3feeca4749a60f0b425fe6b729af700eab5d8dfd50d5c7816"
 metafile = true
@@ -979,7 +984,7 @@ hash = "b0fa70646e2c6739460c2451b0e8d77777a2410d4fb62766e093b21700a2c15d"
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "555c01baea2f2f408f8fdaddaab8961c9ee67136af5d27fde4339c9db7b578f6"
+hash = "c2ea7915bb512dd9af342e85f090029e702e15bcc9be12daa299733078df7a23"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
