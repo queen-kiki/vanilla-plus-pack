@@ -1,0 +1,17 @@
+# Only pictures, no code: textures drawn for this pack, so that ores and stones of other mods go with the resource pack.
+modLoader="lowcodefml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="vanillaplus_looks"
+version="1.0.0"
+displayName="Vanilla Plus Looks"
+description="Zinc ores and Create's natural stones, drawn to go with the look of the pack."
+
+[[dependencies.vanillaplus_looks]]
+modId="create"
+type="optional"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

@@ -559,6 +559,16 @@ hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
 
 [[files]]
+file = "mods/clientsort.pw.toml"
+hash = "3f56430540065191fdcf3980d96a750c4b6a17943574e4809b323f37825178c6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "95d537aa0d795f28f700c3ee8aaaa13a4e69e6f7202ec4bff0a06244c60e262c"
+metafile = true
+
+[[files]]
 file = "mods/comforts.pw.toml"
 hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
 metafile = true
@@ -962,6 +972,10 @@ metafile = true
 file = "mods/the-roads-more-travelled.pw.toml"
 hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
 metafile = true
+
+[[files]]
+file = "mods/vanillaplus-looks.jar"
+hash = "b0fa70646e2c6739460c2451b0e8d77777a2410d4fb62766e093b21700a2c15d"
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"

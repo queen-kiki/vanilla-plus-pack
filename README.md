@@ -122,3 +122,5 @@ v=21.1.300; echo "$(curl -fsSL https://maven.neoforged.net/releases/net/neoforge
 ```
 
 `tweaks/` is the source of our own mod, `mods/vanillaplus-tweaks.jar` (oxygen up high, alpine biomes above the treeline, seasonal airship lift, the altitude readout, autumn harvests, the advancement tab and so on). Rebuild it with `gradlew install` inside `tweaks/` (needs a Java 21+ JDK; Prism's bundled Java works). The pack version shown in-game comes from `pack.toml`, so rebuild after changing it.
+
+`looks/` holds our own textures for other mods (zinc ores, the natural stones of Create), as `mods/vanillaplus-looks.jar`. It has no code. Rebuild it with `python3 looks/build.py`, then `packwiz refresh`.
