@@ -3,6 +3,7 @@
 *.zip
 !mods/vanillaplus-tweaks.jar
 !mods/vanillaplus-looks.jar
+!mods/tidy.jar
 !install/VanillaPlus.zip
 tweaks/build/
 tweaks/.gradle/

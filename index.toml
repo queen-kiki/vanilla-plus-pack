@@ -123,10 +123,6 @@ hash = "2d75ca7461d7bc35dd6b33a5ced91bf0a121ffb20518b01f9f97349d3c62a8eb"
 preserve = true
 
 [[files]]
-file = "config/quickstackcraft-client.properties"
-hash = "15d1f8c4c0ecbd914651f1d3fa1b038897ae77e153333d03f12fb74e87f14eb0"
-
-[[files]]
 file = "config/regions_unexplored/common.json"
 hash = "739389433f0e6a767d32faac14a717e5d4f1fdc9506d779c512e0ad8bbf15eaa"
 
@@ -563,11 +559,6 @@ hash = "97c1ad521ac48aaf6c07a54339dc94ba400df670ec5d98f3d81d14bd728586e4"
 metafile = true
 
 [[files]]
-file = "mods/clientsort.pw.toml"
-hash = "3f56430540065191fdcf3980d96a750c4b6a17943574e4809b323f37825178c6"
-metafile = true
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "95d537aa0d795f28f700c3ee8aaaa13a4e69e6f7202ec4bff0a06244c60e262c"
 metafile = true
@@ -898,11 +889,6 @@ hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
-file = "mods/quickstack-craft.pw.toml"
-hash = "193406249d7b110f8d5b9f75c4581e25e27e2f9ff79b53c784ea15ac2ee73bfb"
-metafile = true
-
-[[files]]
 file = "mods/regions-unexplored.pw.toml"
 hash = "3dcbee513d6df6f3feeca4749a60f0b425fe6b729af700eab5d8dfd50d5c7816"
 metafile = true
@@ -983,12 +969,16 @@ hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
 metafile = true
 
 [[files]]
+file = "mods/tidy.jar"
+hash = "52b0814bffd48d919a5cc5ef13f677f4b3ee4319b3d798ecf8a79223546c2873"
+
+[[files]]
 file = "mods/vanillaplus-looks.jar"
 hash = "b0fa70646e2c6739460c2451b0e8d77777a2410d4fb62766e093b21700a2c15d"
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "c2ea7915bb512dd9af342e85f090029e702e15bcc9be12daa299733078df7a23"
+hash = "fc911ce2899124580574a28bfcb73deb99235a41bf7add141b489d1a99b36f4a"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
