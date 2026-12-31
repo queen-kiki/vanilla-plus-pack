@@ -19,7 +19,7 @@ hash = "4184766bba5088428273331aff19841f3f4ebdc0a132f19645cd0034dbfdb9f1"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "bff32ad70ae5cc62f5dda8e38adb4d2bbf261244b62992cc2127e7677b3e10ed"
+hash = "6106dcd9840b3a8061ab3180445e9b76c044d80732c27353e266241d9340af03"
 
 [[files]]
 file = "config/dynamic_fps.json"

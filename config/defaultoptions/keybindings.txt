@@ -1,6 +1,7 @@
 key_desc.seasonhud.keybind.options:key.keyboard.unknown:NONE
 key_justzoom.keybinds.keybind.zoom:key.keyboard.c:NONE
 key_key.curios.open.desc:key.keyboard.i:NONE
+key_key.estrogen.dash:key.keyboard.z:NONE
 key_key.hide_icons:key.keyboard.unknown:NONE
 key_key.jei.bookmark:key.keyboard.unknown:NONE
 key_key.jei.cheatItemStack:key.keyboard.unknown:NONE
