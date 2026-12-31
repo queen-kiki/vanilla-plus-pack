@@ -1,0 +1,13 @@
+# Mobs that may not destroy or take blocks, though the gamerule mobGriefing is on. Everything else follows the gamerule.
+# "minecraft:fireball" is the ghast's. The last three are Supplementaries' cannons and bombs in the hands of mobs.
+[mobGriefing.mobGriefing]
+	"minecraft:creeper" = "FALSE"
+	"minecraft:enderman" = "FALSE"
+	"minecraft:ghast" = "FALSE"
+	"minecraft:fireball" = "FALSE"
+	"minecraft:wither" = "FALSE"
+	"minecraft:wither_skull" = "FALSE"
+	"minecraft:ender_dragon" = "FALSE"
+	"minecraft:pillager" = "FALSE"
+	"supplementaries:plunderer" = "FALSE"
+	"supplementaries:red_merchant" = "FALSE"

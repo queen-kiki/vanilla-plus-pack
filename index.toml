@@ -110,6 +110,10 @@ file = "config/midnightlib.json"
 hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
 
 [[files]]
+file = "config/moremobgriefingoptions-server.toml"
+hash = "d21941f715035e1b119b3fadd771adf279d73b2f31574e9171ccefa06e87572a"
+
+[[files]]
 file = "config/particular-common.toml"
 hash = "26bebcb2c2a38f280973e18b3554989cdd1fe00724b45a985b5aabb3f09d25d6"
 
@@ -854,6 +858,11 @@ hash = "9a31a191b2cb7340983eb24af0bf83a003dfa39766689f65b8a0d0a4b0b330a9"
 metafile = true
 
 [[files]]
+file = "mods/more-mobgriefing-options.pw.toml"
+hash = "5ab56f8721c1f433b8018a9ccc4dc22a806e7a0efd078a3fcc11c8d096e676ba"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
 metafile = true
@@ -978,7 +987,7 @@ hash = "b0fa70646e2c6739460c2451b0e8d77777a2410d4fb62766e093b21700a2c15d"
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "fc911ce2899124580574a28bfcb73deb99235a41bf7add141b489d1a99b36f4a"
+hash = "52580954a18520a2277839271a9ea95b36d9811c3897910304068ff6deb31c92"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
