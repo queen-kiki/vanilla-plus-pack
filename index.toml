@@ -482,15 +482,6 @@ file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
-file = "config/trmt-client.json"
-hash = "3f05a62ecf2b307ec62e5bf24f645121685bde1bb8ceae1c0fc375a121dac8c8"
-preserve = true
-
-[[files]]
-file = "config/trmt.json"
-hash = "dc616de5844f627b0196f517f4ba92a9a4866a9c2d84a9ca97f4291aa90ac731"
-
-[[files]]
 file = "config/voicechat/translations.properties"
 hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
 
@@ -596,6 +587,10 @@ metafile = true
 file = "mods/countereds-terrain-slabs.pw.toml"
 hash = "ac459cbd85b4ac9c5db308b2cd0fc57c1e98b22aff0af60a166b2f51abce9bce"
 metafile = true
+
+[[files]]
+file = "mods/cozyqol.jar"
+hash = "fe2e0bb0a5d4d8cffb4ae00c17257f0642afe1f26b62856843c15af2cf66a5ff"
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
@@ -973,21 +968,12 @@ hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
 
 [[files]]
-file = "mods/the-roads-more-travelled.pw.toml"
-hash = "f65b4e90302b592586700eb2b2aa23026f1a785b22f1835b1457593f2d020a4f"
-metafile = true
-
-[[files]]
-file = "mods/tidy.jar"
-hash = "52b0814bffd48d919a5cc5ef13f677f4b3ee4319b3d798ecf8a79223546c2873"
-
-[[files]]
 file = "mods/vanillaplus-looks.jar"
 hash = "b0fa70646e2c6739460c2451b0e8d77777a2410d4fb62766e093b21700a2c15d"
 
 [[files]]
 file = "mods/vanillaplus-tweaks.jar"
-hash = "52580954a18520a2277839271a9ea95b36d9811c3897910304068ff6deb31c92"
+hash = "96ab26819c1491f4da57153ce644318f29d50f1f4a4c9dace231594032437a1a"
 
 [[files]]
 file = "resourcepacks/allure-3d-plants.pw.toml"
